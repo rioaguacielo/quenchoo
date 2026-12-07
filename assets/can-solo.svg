@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 360">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2bb39a"/><stop offset=".25" stop-color="#7ee6d3"/><stop offset=".45" stop-color="#3fd0b5"/><stop offset="1" stop-color="#249c86"/></linearGradient></defs>
+  <rect x="22" y="10" width="116" height="14" rx="7" fill="#c9d3d1"/>
+  <path d="M18 24 h124 v300 q0 14 -14 14 h-96 q-14 0 -14 -14z" fill="url(#g)"/>
+  <text x="80" y="70" font-family="Arial Black,Arial" font-weight="900" font-size="20" fill="#fff" text-anchor="middle" stroke="#1f3b38" stroke-width="1">QUENCHOO</text>
+  <rect x="96" y="76" width="40" height="20" rx="10" fill="#e8412c"/><text x="116" y="91" font-family="Arial" font-weight="700" font-size="12" fill="#fff" text-anchor="middle">Hoo!</text>
+  <g transform="translate(36 100) scale(.37)">
+  <!-- hose -->
+  <path d="M170 190 C215 185 225 150 210 120" stroke="#1f3b38" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect x="198" y="96" width="22" height="30" rx="5" fill="#e8412c" transform="rotate(-20 209 111)"/>
+  <!-- can body -->
+  <rect x="60" y="95" width="120" height="175" rx="22" fill="#3fd0b5"/>
+  <rect x="60" y="95" width="120" height="175" rx="22" fill="url(#shine)"/>
+  <rect x="60" y="225" width="120" height="24" fill="#e8412c"/>
+  <ellipse cx="120" cy="270" rx="60" ry="10" fill="#2bb39a"/>
+  <!-- face -->
+  <circle cx="100" cy="160" r="9" fill="#1f3b38"/>
+  <circle cx="140" cy="160" r="9" fill="#1f3b38"/>
+  <circle cx="103" cy="157" r="3" fill="#fff"/>
+  <circle cx="143" cy="157" r="3" fill="#fff"/>
+  <ellipse cx="88" cy="182" rx="9" ry="5" fill="#ff8a7a" opacity=".7"/>
+  <ellipse cx="152" cy="182" rx="9" ry="5" fill="#ff8a7a" opacity=".7"/>
+  <path d="M108 185 Q120 198 132 185" stroke="#1f3b38" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- helmet -->
+  <path d="M52 100 Q120 20 188 100 Z" fill="#e8412c"/>
+  <rect x="40" y="94" width="160" height="16" rx="8" fill="#c7301d"/>
+  <path d="M120 40 L120 96" stroke="#c7301d" stroke-width="6"/>
+  <circle cx="120" cy="72" r="15" fill="#ffd23f"/>
+  <path d="M120 62 l3 7 h7 l-6 5 2 7 -6-4 -6 4 2-7 -6-5 h7z" fill="#e8412c"/>
+  <!-- arms -->
+  <path d="M62 190 Q38 205 46 228" stroke="#2bb39a" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M178 190 L170 190" stroke="#2bb39a" stroke-width="12" stroke-linecap="round"/>
+  <defs><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".18" stop-color="#fff" stop-opacity=".35"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+</g>
+  <rect x="18" y="262" width="124" height="34" fill="#e8412c"/>
+  <text x="80" y="284" font-family="Arial" font-weight="700" font-size="12" fill="#fff" text-anchor="middle">매운맛, 그 다음</text>
+  <text x="80" y="318" font-family="Arial" font-size="10" fill="#e9fffa" text-anchor="middle">TEA DRINK · 355ml</text>
+</svg>
