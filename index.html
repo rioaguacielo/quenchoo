@@ -4,245 +4,217 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QUENCHOO 퀜추 | 매운맛, 그 다음</title>
-<meta name="description" content="매운 음식을 먹은 뒤 입안의 불을 꺼 주는 차음료, 퀜추(QUENCHOO). 맵곰과 소방관 퀜치가 함께합니다.">
+<meta name="description" content="매운 음식을 먹은 뒤 입안의 불을 꺼 주는 녹차 음료, 퀜추(QUENCHOO). 맵곰과 소방관 퀜치가 함께합니다.">
 <meta property="og:title" content="QUENCHOO 퀜추 | 매운맛, 그 다음">
 <meta property="og:description" content="매운 음식 뒤에 마시는 캔 차음료. Hoo! Quench">
+<meta property="og:image" content="img/can-solo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="assets/quenchi.svg" type="image/svg+xml">
+<link rel="icon" href="img/badge.webp">
 </head>
 <body>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a href="#top" class="logo" aria-label="QUENCHOO 홈">QUENCHOO<span class="bubble">Hoo!</span></a>
+    <a href="#top" class="brand"><img src="img/logo-a.webp" alt="QUENCHOO"></a>
     <nav class="menu" id="menu">
-      <a href="#why">브랜드</a>
-      <a href="#characters">캐릭터</a>
+      <a href="#story">브랜드</a>
       <a href="#product">제품</a>
+      <a href="#characters">캐릭터</a>
       <a href="#roadmap">로드맵</a>
       <a href="#contact" class="menu-cta">제휴 문의</a>
     </nav>
-    <button class="burger" aria-label="메뉴 열기" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <button class="burger" aria-label="메뉴" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span></button>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-in">
-      <div class="hero-text">
-        <span class="badge">🔥 2027 출시 준비 중</span>
-        <h1>매운맛,<br><em>그 다음.</em></h1>
-        <p class="lead">떡볶이, 불닭, 마라탕 뒤에 찾아오는 그 불길.<br>퀜추는 매운 음식을 먹은 뒤 입안의 불을 꺼 주는 <strong>캔 차음료</strong>입니다.</p>
-        <div class="btns">
-          <a href="#contact" class="btn btn-red">출시 소식 받기</a>
-          <a href="#characters" class="btn btn-line">캐릭터 만나기</a>
-        </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sun"></div>
-        <img src="assets/mapgom.svg" class="art-bear float-a" alt="">
-        <img src="assets/can-solo.svg" class="art-can float-b" alt="">
-        <img src="assets/quenchi.svg" class="art-quenchi float-c" alt="">
-        <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
-        <span class="say">후~ 살았다!</span>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span>GREEN TEA DRINK · 2027 출시 예정</p>
+      <h1>매운맛,<br>그 다음<span class="red">.</span></h1>
+      <p class="lead">떡볶이, 불닭, 마라탕 뒤에 찾아오는 입안의 불길.<br>퀜추는 그 순간을 위해 만든 캔 녹차 음료입니다.</p>
+      <div class="btns">
+        <a href="#product" class="btn btn-dark">제품 보기</a>
+        <a href="#contact" class="btn btn-ghost">출시 소식 받기 →</a>
       </div>
     </div>
-    <div class="wave"></div>
-  </section>
-
-  <!-- TICKER -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-in">
-      <span>HOO! QUENCH</span><span>매운맛, 그 다음</span><span>떡볶이 옆에 퀜추</span><span>불닭 옆에 퀜추</span><span>마라탕 옆에 퀜추</span>
-      <span>HOO! QUENCH</span><span>매운맛, 그 다음</span><span>떡볶이 옆에 퀜추</span><span>불닭 옆에 퀜추</span><span>마라탕 옆에 퀜추</span>
+    <div class="hero-visual">
+      <div class="halo"></div>
+      <img src="img/can-solo.webp" alt="퀜추 캔 — 퀜치 단독형" class="hero-can">
+      <span class="float f1">355ml 슬림 캔</span>
+      <span class="float f2">Hoo! Quench</span>
     </div>
   </div>
+  <ul class="wrap points">
+    <li><b>01</b>매운 음식 전용 음료</li>
+    <li><b>02</b>입안을 식혀 주는 차 블렌딩</li>
+    <li><b>03</b>맵곰 · 퀜치 캐릭터 IP</li>
+  </ul>
+</section>
 
-  <!-- WHY -->
-  <section id="why" class="sec">
-    <div class="wrap">
-      <p class="eyebrow">WHY QUENCHOO</p>
-      <h2>매운맛은 커졌는데,<br>'그 다음'은 비어 있었어요.</h2>
-      <div class="cards3">
-        <div class="card">
-          <div class="ico">🥤</div>
-          <h3>탄산은 더 따갑고</h3>
-          <p>매운 입에 탄산을 넣으면 얼얼함이 오히려 커집니다.</p>
-        </div>
-        <div class="card">
-          <div class="ico">🥛</div>
-          <h3>우유는 들고 다니기 불편하고</h3>
-          <p>효과는 알지만 늘 곁에 두기는 어렵습니다.</p>
-        </div>
-        <div class="card card-mint">
-          <div class="ico">🧯</div>
-          <h3>그래서 퀜추를 만들었어요</h3>
-          <p>매운 음식 바로 옆에 두는, 매운 음식 전용 차음료.</p>
-        </div>
-      </div>
-
-      <div class="stats">
-        <div class="stat">
-          <b>2.6<small>배</small></b>
-          <span>불닭 브랜드를 앞세운 삼양식품 매출 성장<br>(2022년 9,090억 → 2025년 2조 3,518억 원)</span>
-          <a href="https://www.sidae.com/article/2026052914180440407" target="_blank" rel="noopener">출처: 시대경제</a>
-        </div>
-        <div class="stat">
-          <b>59<small>억 달러</small></b>
-          <span>2032년 글로벌 핫소스 시장 전망<br>(2024년 33억 달러)</span>
-          <a href="https://www.hankyung.com/article/202509260547g" target="_blank" rel="noopener">출처: 한국경제</a>
-        </div>
-        <div class="stat">
-          <b>11<small>조 원</small></b>
-          <span>2023년 국내 음료류 시장<br>(2018년 이후 연평균 5.5% 성장)</span>
-          <a href="https://pwc.com/kr/ko/insights/industry-focus/samilpwc_k-beverage-zero-or-more.pdf" target="_blank" rel="noopener">출처: 삼일PwC</a>
-        </div>
-      </div>
+<!-- STORY -->
+<section id="story" class="sec story">
+  <div class="wrap">
+    <p class="label">OUR STORY</p>
+    <h2 class="statement">매운맛을 즐기는 사람은 크게 늘었지만,<br><span class="muted">그 다음에 마실 음료는 아직 없었습니다.</span></h2>
+    <div class="cols3">
+      <div class="col"><span class="col-n">탄산</span><p>매운 입에는 오히려 더 따갑게 느껴집니다.</p></div>
+      <div class="col"><span class="col-n">우유</span><p>효과는 알지만 늘 들고 다니기는 어렵습니다.</p></div>
+      <div class="col col-hl"><span class="col-n">퀜추</span><p>매운 음식 바로 옆에 두는, 매운 음식 전용 차음료.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- NAME -->
-  <section class="sec name-sec">
-    <div class="wrap name-in">
-      <div class="eq">
-        <span class="chip chip-mint">QUENCH<small>불을 끄다 · 갈증을 풀다</small></span>
-        <span class="plus">+</span>
-        <span class="chip chip-red">Hoo~<small>매운 걸 먹고 내뱉는 소리</small></span>
-        <span class="plus">=</span>
-        <span class="chip chip-ink">QUENCHOO<small>퀜추</small></span>
-      </div>
-      <p class="name-desc">매운 걸 먹고 "후~" 하고 내뱉는 그 순간, 불을 끄러 달려오는 음료. 이름에 브랜드의 이야기가 다 들어 있습니다.</p>
-    </div>
-  </section>
+<section class="stats-band">
+  <div class="wrap stats">
+    <div class="stat"><b>2.6×</b><p>불닭 브랜드를 앞세운 삼양식품 매출 성장<br>2022년 9,090억 → 2025년 2조 3,518억 원</p><a href="https://www.sidae.com/article/2026052914180440407" target="_blank" rel="noopener">시대경제</a></div>
+    <div class="stat"><b>$5.9B</b><p>2032년 글로벌 핫소스 시장 전망<br>2024년 33억 달러에서 성장</p><a href="https://www.hankyung.com/article/202509260547g" target="_blank" rel="noopener">한국경제</a></div>
+    <div class="stat"><b>11조</b><p>2023년 국내 음료류 시장<br>2018년 이후 연평균 5.5% 성장</p><a href="https://pwc.com/kr/ko/insights/industry-focus/samilpwc_k-beverage-zero-or-more.pdf" target="_blank" rel="noopener">삼일PwC</a></div>
+  </div>
+</section>
 
-  <!-- CHARACTERS -->
-  <section id="characters" class="sec chars">
-    <div class="wrap">
-      <p class="eyebrow">CHARACTERS</p>
-      <h2>불을 뿜는 맵곰,<br>불을 끄는 퀜치.</h2>
-      <div class="char-grid">
-        <article class="char char-bear">
-          <div class="char-img"><img src="assets/mapgom.svg" alt="맵곰 캐릭터"></div>
-          <div class="char-body">
-            <span class="tag">매운맛 담당</span>
-            <h3>맵곰</h3>
-            <p>통통한 갈색 곰. 매운 걸 너무 좋아하지만 먹을 때마다 얼굴이 빨개지고 눈물을 흘리는 먹보예요. 오늘도 떡볶이를 먹다 입에서 불을 뿜습니다.</p>
-          </div>
-        </article>
-        <article class="char char-quenchi">
-          <div class="char-img"><img src="assets/quenchi.svg" alt="퀜치 캐릭터"></div>
-          <div class="char-body">
-            <span class="tag">불 끄기 담당</span>
-            <h3>퀜치</h3>
-            <p>민트색 캔이 몸통이고 빨간 소방 헬멧을 쓴 작은 소방관. 작지만 용감해서, 불이 나면 호스로 시원한 차를 뿌리며 달려옵니다.</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="story">
-        <div class="step"><span class="num">1</span><div class="step-emoji">🌶️🐻🔥</div><p>맵곰이 매운 떡볶이를 먹다가<br><b>입에서 불을 뿜는다.</b></p></div>
-        <div class="step"><span class="num">2</span><div class="step-emoji">🧑‍🚒💦</div><p>퀜치가 출동해 차 물줄기로 불을 끄고,<br><b>하얀 김이 피어오른다.</b></p></div>
-        <div class="step"><span class="num">3</span><div class="step-emoji">😮‍💨🐻✨</div><p>맵곰이 "후~ 살았다" 하며<br><b>다시 매운 음식을 즐긴다.</b></p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRODUCT -->
-  <section id="product" class="sec">
-    <div class="wrap">
-      <p class="eyebrow">PRODUCT</p>
-      <h2>한 손에 쏙, 355ml 슬림 캔.</h2>
-      <p class="sub">같은 로고와 캐릭터로 두 가지 패키지를 준비하고 있어요.</p>
-      <div class="cans">
-        <div class="can-card">
-          <div class="can-stage mint"><img src="assets/can-solo.svg" alt="퀜치 단독형 캔 패키지 시안"></div>
-          <h3>퀜치 단독형</h3>
-          <p>민트색 캔 가운데 퀜치를 크게, 아래에 빨간 띠. 멀리서도 눈에 띄는 기본 제품입니다.</p>
-          <span class="pill">기본 제품 · 편의점·마트</span>
-        </div>
-        <div class="can-card">
-          <div class="can-stage cream"><img src="assets/can-story.svg" alt="맵곰과 퀜치 스토리형 캔 패키지 시안"></div>
-          <h3>맵곰 + 퀜치 스토리형</h3>
-          <p>맵곰이 뿜는 불을 퀜치가 끄는 장면을 캔 하나에. 초록 물결이 불꽃을 덮습니다.</p>
-          <span class="pill pill-red">출시 기념 한정판 · 매운 음식점 협업</span>
-        </div>
-      </div>
-      <ul class="specs">
-        <li><b>종류</b>차음료 (캔)</li>
-        <li><b>용량</b>355ml 슬림 캔</li>
-        <li><b>원료</b>매운맛 뒤 열감을 달래는 차 블렌딩</li>
-        <li><b>생산</b>HACCP 인증 업체 위탁생산</li>
-      </ul>
-      <p class="note">※ 패키지 이미지는 디자인 시안이며, 제품 사양과 문구는 출시 전에 바뀔 수 있습니다.</p>
-    </div>
-  </section>
-
-  <!-- WHERE -->
-  <section class="sec where">
-    <div class="wrap">
-      <p class="eyebrow">WHERE</p>
-      <h2>매운 음식이 있는 곳, 바로 옆에.</h2>
-      <div class="where-grid">
-        <div class="where-item"><span>🏪</span><h3>편의점</h3><p>매운 라면 바로 옆 냉장고</p></div>
-        <div class="where-item"><span>🍢</span><h3>매운 음식점</h3><p>떡볶이·치킨·마라탕 매장 묶음 판매</p></div>
-        <div class="where-item"><span>🎪</span><h3>대학가·축제</h3><p>시음회와 매운맛 챌린지</p></div>
-        <div class="where-item"><span>📱</span><h3>온라인</h3><p>자사몰·스마트스토어</p></div>
-        <div class="where-item"><span>✈️</span><h3>해외</h3><p>K-매운맛을 따라 미국·동남아로</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ROADMAP -->
-  <section id="roadmap" class="sec">
-    <div class="wrap">
-      <p class="eyebrow">ROADMAP</p>
-      <h2>퀜추가 출동하기까지.</h2>
-      <ol class="timeline">
-        <li><span class="when">2026.12 – 2027.01</span><h3>법인 설립 · 상표 출원</h3><p>퀜추·맵곰·퀜치 상표 출원</p></li>
-        <li><span class="when">2027.01 – 03</span><h3>레시피 시작품 개발</h3><p>위탁생산 업체 2곳 이상과 시작품·품질검사</p></li>
-        <li><span class="when">2027.04 – 05</span><h3>시음회 · 패키지 확정</h3><p>소비자 의견으로 맛을 다듬고 캔 디자인 확정</p></li>
-        <li class="hot"><span class="when">2027.06</span><h3>첫 출시</h3><p>초도 생산, 온라인 출시</p></li>
-        <li><span class="when">2027 하반기</span><h3>크라우드펀딩 · 편의점 입점 협의</h3><p>더 많은 매운 음식 곁으로</p></li>
-      </ol>
-      <p class="note">※ 일정은 계획이며 진행 상황에 따라 바뀔 수 있습니다.</p>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="sec contact">
-    <div class="wrap contact-in">
+<!-- PRODUCT -->
+<section id="product" class="sec">
+  <div class="wrap">
+    <div class="head-row">
       <div>
-        <p class="eyebrow light">PARTNER WITH US</p>
-        <h2>퀜추와 함께<br>불을 꺼 주세요.</h2>
-        <p>매운 음식 매장 제휴, 음료 위탁생산, 유통·입점, 캐릭터 협업 제안을 기다립니다. 출시 소식도 가장 먼저 알려 드릴게요.</p>
-        <div class="btns">
-          <a href="mailto:rio.agua.cielo@gmail.com?subject=%5B%ED%80%9C%EC%B6%94%5D%20%EC%A0%9C%ED%9C%B4%20%EB%AC%B8%EC%9D%98" class="btn btn-white">제휴 문의하기</a>
-          <a href="https://www.instagram.com/road725/" target="_blank" rel="noopener" class="btn btn-line-white">인스타그램 @road725</a>
-        </div>
+        <p class="label">PRODUCT</p>
+        <h2>캔 하나, 두 가지 이야기.</h2>
       </div>
-      <img src="assets/quenchi.svg" class="contact-art" alt="" aria-hidden="true">
+      <p class="head-desc">같은 로고와 캐릭터로 두 가지 패키지를 준비하고 있습니다. 355ml 슬림 캔에 녹차 기반 블렌딩을 담습니다.</p>
     </div>
-  </section>
+    <div class="cans">
+      <article class="can-card">
+        <div class="can-bg bg-mint"><img src="img/can-solo.webp" alt="퀜치 단독형 캔"></div>
+        <div class="can-info">
+          <div><h3>퀜치 단독형</h3><p>멀리서도 눈에 띄는 민트 캔. 편의점·마트용 기본 제품.</p></div>
+          <span class="tag">STANDARD</span>
+        </div>
+      </article>
+      <article class="can-card">
+        <div class="can-bg bg-cream"><img src="img/can-story.webp" alt="맵곰과 퀜치 스토리형 캔"></div>
+        <div class="can-info">
+          <div><h3>맵곰 + 퀜치 스토리형</h3><p>맵곰의 불을 퀜치가 끄는 장면을 캔 하나에. 출시 기념 한정판.</p></div>
+          <span class="tag tag-red">LIMITED</span>
+        </div>
+      </article>
+    </div>
+    <dl class="specs">
+      <div><dt>종류</dt><dd>녹차 음료 (캔)</dd></div>
+      <div><dt>용량</dt><dd>355ml 슬림 캔</dd></div>
+      <div><dt>원료</dt><dd>매운맛 뒤 열감을 달래는 차 블렌딩</dd></div>
+      <div><dt>생산</dt><dd>HACCP 인증 업체 위탁생산</dd></div>
+    </dl>
+    <p class="note">패키지는 디자인 시안이며, 제품 사양과 문구는 출시 전에 바뀔 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section id="characters" class="sec chars">
+  <div class="wrap">
+    <p class="label">CHARACTERS</p>
+    <h2>불을 뿜는 맵곰,<br>불을 끄는 퀜치.</h2>
+
+    <div class="char-row">
+      <div class="char-pic pic-warm"><img src="img/mapgom.webp" alt="맵곰"></div>
+      <div class="char-text">
+        <span class="role">매운맛 담당</span>
+        <h3>맵곰 <small>MAPGOM</small></h3>
+        <p>매운 걸 너무 좋아하지만 먹을 때마다 얼굴이 빨개지고 눈물을 흘리는 통통한 갈색 곰. 오늘도 떡볶이를 먹다 입에서 불을 뿜습니다.</p>
+      </div>
+    </div>
+
+    <div class="char-row rev">
+      <div class="char-pic pic-mint"><img src="img/quenchi-2.webp" alt="퀜치"></div>
+      <div class="char-text">
+        <span class="role role-green">불 끄기 담당</span>
+        <h3>퀜치 <small>QUENCHI</small></h3>
+        <p>녹차 캔이 몸통이고 빨간 소방 헬멧을 쓴 작은 소방관. 작지만 용감해서, 불이 나면 호스로 시원한 차를 뿌리며 달려옵니다.</p>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li><span>01</span><p>맵곰이 매운 떡볶이를 먹다가 입에서 불을 뿜는다.</p></li>
+      <li><span>02</span><p>퀜치가 출동해 차 물줄기로 불을 끄고, 하얀 김이 피어오른다.</p></li>
+      <li><span>03</span><p>맵곰이 "후~ 살았다" 하며 다시 매운 음식을 즐긴다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- NAME -->
+<section class="sec name">
+  <div class="wrap name-in">
+    <img src="img/logo-c.webp" alt="QUENCHOO Hoo! 로고" class="name-logo">
+    <div class="name-text">
+      <p class="label">THE NAME</p>
+      <h2>QUENCH + Hoo~</h2>
+      <p>영어 <b>quench</b>(불을 끄다, 갈증을 풀다)에 매운 걸 먹고 내뱉는 소리 <b>"후~"</b>를 더했습니다. 이름 안에 브랜드의 이야기가 모두 들어 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="sec dark">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <p class="label light">ROADMAP</p>
+        <h2>매운 음식이 있는 곳,<br>바로 옆으로.</h2>
+      </div>
+      <ul class="where">
+        <li>편의점 매운 라면 옆</li><li>떡볶이·치킨·마라탕 매장</li><li>대학가·지역 축제</li><li>자사몰·스마트스토어</li><li>미국·동남아 수출</li>
+      </ul>
+    </div>
+    <ol class="timeline">
+      <li><span class="when">2026.12 – 2027.01</span><h3>법인 설립 · 상표 출원</h3></li>
+      <li><span class="when">2027.01 – 03</span><h3>레시피 시작품 개발</h3></li>
+      <li><span class="when">2027.04 – 05</span><h3>시음회 · 패키지 확정</h3></li>
+      <li class="hot"><span class="when">2027.06</span><h3>첫 출시</h3></li>
+      <li><span class="when">2027 하반기</span><h3>펀딩 · 편의점 입점 협의</h3></li>
+    </ol>
+    <p class="note light">일정은 계획이며 진행 상황에 따라 바뀔 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec contact">
+  <div class="wrap contact-in">
+    <img src="img/badge.webp" alt="" class="badge" aria-hidden="true">
+    <div>
+      <p class="label">PARTNER WITH US</p>
+      <h2>퀜추와 함께<br>불을 꺼 주세요.</h2>
+      <p class="contact-p">매운 음식 매장 제휴, 음료 위탁생산, 유통·입점, 캐릭터 협업 제안을 기다립니다. 출시 소식도 가장 먼저 알려 드릴게요.</p>
+      <div class="btns">
+        <a href="mailto:rio.agua.cielo@gmail.com?subject=%5B%ED%80%9C%EC%B6%94%5D%20%EC%A0%9C%ED%9C%B4%20%EB%AC%B8%EC%9D%98" class="btn btn-red">제휴 문의하기</a>
+        <a href="https://www.instagram.com/road725/" target="_blank" rel="noopener" class="btn btn-ghost">인스타그램 @road725 →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 </main>
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <a href="#top" class="logo logo-white">QUENCHOO<span class="bubble">Hoo!</span></a>
-    <p>주식회사 퀜추 (설립 예정) · <a href="mailto:rio.agua.cielo@gmail.com">rio.agua.cielo@gmail.com</a> · <a href="https://www.instagram.com/road725/" target="_blank" rel="noopener">@road725</a><br>© 2026 QUENCHOO. All rights reserved.</p>
+    <img src="img/logo-a.webp" alt="QUENCHOO" class="foot-logo">
+    <p>주식회사 퀜추 (설립 예정) · <a href="mailto:rio.agua.cielo@gmail.com">rio.agua.cielo@gmail.com</a> · <a href="https://www.instagram.com/road725/" target="_blank" rel="noopener">@road725</a></p>
+    <p class="copy">© 2026 QUENCHOO</p>
   </div>
 </footer>
 
 <script>
-  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
-  document.querySelectorAll('.card, .stat, .char, .step, .can-card, .where-item, .timeline li').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
+  document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.statement,.col,.stat,.can-card,.char-row,.steps li,.name-in,.timeline li,.contact-in').forEach(el=>{el.classList.add('rv');io.observe(el)});
 </script>
 </body>
 </html>
